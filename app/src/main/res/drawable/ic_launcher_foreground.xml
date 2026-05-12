@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Yellow background circle -->
+    <path
+        android:fillColor="#F7C948"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- Red inner design - stylized temple/art symbol -->
+    <path
+        android:fillColor="#CC2200"
+        android:pathData="M54,30L42,50L46,50L46,65L62,65L62,50L66,50Z" />
+    <!-- Small decorative dot -->
+    <path
+        android:fillColor="#CC2200"
+        android:pathData="M54,25m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>

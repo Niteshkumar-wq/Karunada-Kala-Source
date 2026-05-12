@@ -1,0 +1,8 @@
+<resources>
+    <color name="karnataka_yellow">#F7C948</color>
+    <color name="karnataka_red">#CC2200</color>
+    <color name="karnataka_yellow_light">#FFF3CD</color>
+    <color name="karnataka_red_dark">#991A00</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
